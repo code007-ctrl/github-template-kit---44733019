@@ -1,0 +1,41 @@
+candidate_id,degree,experience_years,skills,projects,certifications
+C-001,B.E. Computer Science,2,HTML;Excel;CSS;Java;Machine Learning,Synthetic project using HTML,None
+C-002,B.Tech IT,3,HTML;Git;Machine Learning;Tableau;Python,Synthetic project using HTML,None
+C-003,B.Tech IT,0,SQL;CSS;Machine Learning;Python,Synthetic project using SQL,CSS fundamentals
+C-004,B.Tech IT,0,CSS;JavaScript;Java;Python;Excel;HTML,Synthetic project using CSS,None
+C-005,B.Sc Computer Science,4,Git;Java;JavaScript;Excel;HTML,Synthetic project using Git,None
+C-006,MCA,5,SQL;Python;Tableau;HTML;Excel;Machine Learning,Synthetic project using SQL,Python fundamentals
+C-007,B.Tech IT,6,Git;Tableau;JavaScript;HTML;Python;CSS,Synthetic project using Git,None
+C-008,B.Sc Computer Science,0,CSS;Tableau;JavaScript;Excel,Synthetic project using CSS,None
+C-009,B.Tech IT,0,Machine Learning;CSS;Excel;SQL,Synthetic project using Machine Learning,CSS fundamentals
+C-010,MCA,0,JavaScript;Python;Excel;Java;CSS,Synthetic project using JavaScript,None
+C-011,B.Sc Computer Science,0,Machine Learning;Java;Tableau;Excel;Python,Synthetic project using Machine Learning,None
+C-012,B.E. Computer Science,4,HTML;Git;CSS;Tableau;Excel,Synthetic project using HTML,Git fundamentals
+C-013,MCA,5,CSS;Machine Learning;Tableau;SQL;Excel,Synthetic project using CSS,None
+C-014,B.Tech IT,1,Machine Learning;SQL;Git;HTML;Excel,Synthetic project using Machine Learning,None
+C-015,B.Sc Computer Science,1,Tableau;Python;HTML,Synthetic project using Tableau,Python fundamentals
+C-016,B.Tech IT,4,Python;Excel;Tableau,Synthetic project using Python,None
+C-017,B.Tech IT,0,CSS;Excel,Synthetic project using CSS,None
+C-018,MCA,3,HTML;Java;Machine Learning;JavaScript,Synthetic project using HTML,Java fundamentals
+C-019,B.Sc Computer Science,4,HTML;Git;SQL;Machine Learning,Synthetic project using HTML,None
+C-020,MCA,5,HTML;CSS,Synthetic project using HTML,None
+C-021,B.E. Computer Science,5,HTML;Excel;Tableau,Synthetic project using HTML,Excel fundamentals
+C-022,B.Sc Computer Science,3,Python;SQL,Synthetic project using Python,None
+C-023,MCA,0,Machine Learning;Tableau;JavaScript,Synthetic project using Machine Learning,None
+C-024,B.E. Computer Science,3,Tableau;HTML;Python;Machine Learning;JavaScript;Excel,Synthetic project using Tableau,HTML fundamentals
+C-025,B.Sc Computer Science,5,Tableau;Excel;CSS,Synthetic project using Tableau,None
+C-026,B.Tech IT,0,Tableau;SQL;Python;CSS;JavaScript,Synthetic project using Tableau,None
+C-027,B.Tech IT,6,Java;JavaScript,Synthetic project using Java,JavaScript fundamentals
+C-028,MCA,4,Java;CSS;Machine Learning;SQL;JavaScript,Synthetic project using Java,None
+C-029,MCA,2,Java;Machine Learning;JavaScript;HTML;Tableau;Python,Synthetic project using Java,None
+C-030,B.E. Computer Science,5,Java;CSS;SQL;Excel,Synthetic project using Java,CSS fundamentals
+C-031,B.Tech IT,0,HTML;SQL;JavaScript;Excel,Synthetic project using HTML,None
+C-032,B.Tech IT,0,Git;Tableau;Excel,Synthetic project using Git,None
+C-033,B.E. Computer Science,2,CSS;Git;Machine Learning;SQL;Python;Java,Synthetic project using CSS,Git fundamentals
+C-034,B.Tech IT,4,HTML;Machine Learning;JavaScript;SQL,Synthetic project using HTML,None
+C-035,MCA,3,Excel;CSS;SQL,Synthetic project using Excel,None
+C-036,MCA,4,Excel;Machine Learning;Git;Tableau;Python;Java,Synthetic project using Excel,Machine Learning fundamentals
+C-037,B.Sc Computer Science,2,Excel;Git;Python;Tableau;HTML,Synthetic project using Excel,None
+C-038,B.Sc Computer Science,5,CSS;Git,Synthetic project using CSS,None
+C-039,B.Tech IT,2,SQL;Tableau;Git;Java,Synthetic project using SQL,Tableau fundamentals
+C-040,B.Sc Computer Science,3,Python;JavaScript;CSS;SQL;Machine Learning,Synthetic project using Python,None
