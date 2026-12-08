@@ -15,6 +15,11 @@ A Generative AI application that ranks anonymous candidate profiles against a jo
 
 **Outputs:** Must-have and nice-to-have skills, match score (0–100), matched and missing skills, two-line justification, ranked shortlist and side-by-side comparison.
 
+
+https://github.com/user-attachments/assets/42d278d4-a5ea-4cae-a60f-07f8f853a60f
+
+
+
 **Mandatory requirements (design checklist, not test results):**
 - [ ] Upload CSV with Streamlit and preview with `st.dataframe`.
 - [ ] Validate required columns; reject empty or invalid files and personal information columns.
