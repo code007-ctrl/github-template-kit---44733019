@@ -7,7 +7,7 @@ Welcome to my personal GitHub AI Portfolio! This repository showcases my learnin
 ## 👨‍🎓 Student Information
 
 - **Name:** Hitesh Khumar
-- **Course:** B.E. Computer Science and Engineering
+- **Course:** BJDS
 - **Programme:** T.I.M.E. Generative AI Module
 - **Project ID:** AI-12
 - **Project Name:** Resume Shortlisting Assistant
